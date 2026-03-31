@@ -19,15 +19,24 @@
 ### Parents
 | Person | Spouse | Notes |
 |--------|--------|-------|
-| **Clifford Gomez** | Gertrude Henry (née Virge) | Father |
-| **Gertrude Henry** | Clifford Gomez | Mother, only child |
+| **Prof. Clifford Gomez** ("Cliffy") | Prof. Gertrude Gomez (née Virge) | Father, son of Archibald & Clara Gomez |
+| **Prof. Gertrude Gomez** (née Virge) | Prof. Clifford Gomez | Mother, only child, daughter of Henry Virge & Mary Virge |
 
 ### Children & Grandchildren
-| Person | Spouse | Children | Notes |
-|--------|--------|----------|-------|
-| **Anil Clifford** | Radhika Ananthan | Anika Eden Clifford | Eldest |
-| **Ajith Clifford** | Vincy | Tony Clifford, Evan Clifford, Julia Clifford | Middle brother |
-| **John (Archie) Clifford** | Babitha | Ethan Clifford | Youngest brother, also known as Archie |
+| Person | Spouse | Spouse's Parents | Children | Notes |
+|--------|--------|---------------|----------|-------|
+| **Anil Clifford** | Radhika Ananthan | Ananthan T. R. & Mercy Ananthan | Anika Eden Clifford | Eldest |
+| **Ajith Henry Clifford** | Vincy | | Tony Clifford, Evan Clifford, Julia Clifford | Middle brother |
+| **John (Archie) Clifford** | Babitha Benedict | | Ethan Clifford | Youngest brother, also known as Archie |
+
+### Radhika's Family (Ananthan)
+| Person | Relation | Notes |
+|--------|----------|-------|
+| **Ananthan T. R.** | Father-in-law | Husband of Mercy Ananthan |
+| **Mercy Ananthan** | Mother-in-law | Wife of Ananthan T. R. |
+| **Kavitha Ananthan** | Sister-in-law | Daughter of Ananthan T. R. & Mercy, wife of Vishal Sudam |
+| **Vishal Sudam** | Brother-in-law | Husband of Kavitha Ananthan |
+| **Vihaan Sudam** | Nephew | Son of Kavitha Ananthan & Vishal Sudam |
 
 ---
 
