@@ -1,0 +1,127 @@
+graph TD
+    %% ============================================================
+    %% YOUR IMMEDIATE FAMILY
+    %% ============================================================
+    GH["Gertrude Henry"] === CG["Clifford Gomez"]
+    GH --- AC["Anil Clifford"]
+    GH --- AJC["Ajith Clifford"]
+    GH --- JAC["John (Archie) Clifford"]
+
+    AC === RA["Radhika Ananthan"]
+    AC --- AE["Anika Eden Clifford"]
+
+    AJC === V["Vincy"]
+    AJC --- TC["Tony Clifford"]
+    AJC --- EC["Evan Clifford"]
+    AJC --- JC["Julia Clifford"]
+
+    JAC === B["Babitha"]
+    JAC --- ETH["Ethan Clifford"]
+
+    %% ============================================================
+    %% DIRECT LINEAGE - VIA HENRY VIRGE (MUM'S FATHER)
+    %% ============================================================
+    GH --- HV["Henry Virge"]
+    HV --- MR["Mary Rozario"]
+    MR --- MRF["Mary Rozario's Father"]
+    MRF --- PGF["Portuguese Great-Great-Grandfather"]
+
+    %% ============================================================
+    %% DIRECT LINEAGE - VIA MARY FERNANDEZ (MUM'S MOTHER)
+    %% ============================================================
+    GH --- MF["Mary Fernandez (née Virge)"]
+    MF --- NF["Norbert Fernandez"]
+    NF --- JF["Joanna Fernandez"]
+
+    %% ============================================================
+    %% ROZARIO FAMILY EXTENSIONS
+    %% ============================================================
+    MRF --- B1["Mary Rozario's Father's Older Brother"]
+    B1 --- LR["Lawrence Rozario"]
+    LR --- LW["Lawrence's Wife"]
+
+    %% Lawrence's children
+    LR --- FR["Fr. Richard (oldest)"]
+    LR --- FK["Frank"]
+    LR --- RB["Robert"]
+    LR --- PT["Peter"]
+    LR --- JR["John Rozario"]
+    LR --- ED["Edward Rozario"]
+
+    %% John (Kutty) Rozario's family
+    MR === JKR["John (Kutty) Rozario"]
+    JKR --- ACY["Allen Cy Virge"]
+
+    JKR --- JW["John's Wife"]
+    JW --- HLD["Hilda (oldest)"]
+    JW --- FAJ["Fr. A J Rozario"]
+    JW --- EGR["Edgar Rozario"]
+    JW --- STZ["Stanley Rozario"]
+    JW --- MRT["Myrtle Rozario"]
+
+    %% Edward Rozario's family
+    ED === JUL["Julie"]
+    ED --- HUB["Hubert Rozario"]
+    ED --- LLolly["Llolly"]
+    ED --- MRL["Meryl"]
+    ED --- SHRL["Shirley"]
+
+    %% Hubert's family
+    HUB === PRW["Pearly (wife)"]
+    HUB --- RYN["Ryan Rozario"]
+    HUB --- CRL["Carol Rozario"]
+    HUB --- JULN["Julian Rozario"]
+
+    %% Pearly's sister (Norma) connection
+    PRW --- NORM["Norma (sister)"]
+
+    %% Edgar Rozario's family
+    EGR === YV["Yvonne"]
+    EGR --- MRR["Marie Rozario"]
+    EGR --- CLC["Calcino Rozario"]
+    EGR --- VNC["Vincent Rozario"]
+    EGR --- PRD["Pearly Rozario (daughter)"]
+    EGR --- JEN["Jean Rozario"]
+    EGR --- ADY["Audrey Rozario"]
+
+    %% ============================================================
+    %% DUGGIE & DANNY CONNECTION (IN-LAWS & BLOOD RELATIVES)
+    %% ============================================================
+    LW --- BRL["Lawrence's Wife's Brother"]
+    BRL --- CHD["[Child]"]
+    CHD --- DND["Duggie & Danny (brothers)"]
+
+    DND --- DGG["Duggie"]
+    DND --- DNY["Danny"]
+
+    DGG === NORM
+    DNY === MRR
+
+    %% ============================================================
+    %% FERNANDEZ FAMILY EXTENSIONS
+    %% ============================================================
+    NF --- NFB["Norbert's Brother"]
+    NF --- VCT["Victoria"]
+    NF --- MRM["Marymma"]
+    NF --- GST["Gertrude (step-sister)"]
+
+    %% Norbert's brother's line
+    NFB --- CHD2["[Child]"]
+    CHD2 --- ALEX["Alex"]
+    ALEX --- SMA["Suma"]
+
+    %% ============================================================
+    %% STYLING
+    %% ============================================================
+    style AC fill:#e1f5ff
+    style AJC fill:#e1f5ff
+    style JAC fill:#e1f5ff
+    style AE fill:#fff4e1
+    style TC fill:#fff4e1
+    style EC fill:#fff4e1
+    style JC fill:#fff4e1
+    style ETH fill:#fff4e1
+    style GH fill:#ffe1f5
+    style HV fill:#ffe1f5
+    style MF fill:#ffe1f5
+    style MR fill:#e1ffe1
